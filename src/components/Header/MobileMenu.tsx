@@ -50,7 +50,6 @@ export default function MobileMenu({
     { href: `/${lang}/about`, label: dictionary.navigation.about },
     { href: `/${lang}/projects`, label: dictionary.navigation.projects },
     { href: `/${lang}/news`, label: dictionary.navigation.materials },
-    { href: `/${lang}/reports`, label: dictionary.navigation.reports },
   ];
 
   const socialLinks = dictionary.footer.social_links || {};
@@ -158,9 +157,9 @@ export default function MobileMenu({
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.5 }}
                   >
-                    <a href={`mailto:${dictionary.footer.foundation_email || "info@mercyandhealth.org"}`} className={styles.contactLink}>
+                    <a href={`mailto:${dictionary.footer.foundation_email || "mercyhealthua@gmail.com"}`} className={styles.contactLink}>
                       <Mail size={20} />
-                      <span>{dictionary.footer.foundation_email || "info@mercyandhealth.org"}</span>
+                      <span>{dictionary.footer.foundation_email || "mercyhealthua@gmail.com"}</span>
                     </a>
                   </motion.div>
                 </div>

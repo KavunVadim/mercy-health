@@ -82,8 +82,8 @@ export default function Contacts({ dictionary }: { dictionary: Dictionary }) {
                 <div className={styles.icon}><Mail size={24} /></div>
                 <div>
                   <span className={styles.label}>{dict.about.contacts_tab.labels.email}</span>
-                  <a href={`mailto:${footerDict.foundation_email || "info@mercyandhealth.org"}`} className={styles.value}>
-                    {footerDict.foundation_email || "info@mercyandhealth.org"}
+                  <a href={`mailto:${footerDict.foundation_email || "mercyhealthua@gmail.com"}`} className={styles.value}>
+                    {footerDict.foundation_email || "mercyhealthua@gmail.com"}
                   </a>
                 </div>
               </li>

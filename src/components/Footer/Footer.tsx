@@ -95,7 +95,6 @@ export default function Footer({
           <h4 className={styles.colTitle}>{dictionary.navigation.materials}</h4>
           <ul className={styles.list}>
             <li><Link href={`/${lang}/news`}>{dictionary.navigation.news || dictionary.navigation.materials}</Link></li>
-            <li><Link href={`/${lang}/reports`}>{dictionary.navigation.reports}</Link></li>
           </ul>
         </div>
 
@@ -118,8 +117,8 @@ export default function Footer({
             </li>
             <li>
               <Mail size={16} />
-              <a href={`mailto:${dictionary.footer.foundation_email || "info@mercyandhealth.org"}`}>
-                {dictionary.footer.foundation_email || "info@mercyandhealth.org"}
+              <a href={`mailto:${dictionary.footer.foundation_email || "mercyhealthua@gmail.com"}`}>
+                {dictionary.footer.foundation_email || "mercyhealthua@gmail.com"}
               </a>
             </li>
             <li>

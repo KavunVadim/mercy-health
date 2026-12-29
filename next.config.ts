@@ -74,7 +74,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     // Без цього / (і старі шляхи без локалі) віддавали 200 з порожнім каркасом
     // через клієнтський redirect() — Google бачив дубль головної.
-    const legacyRoutes = ["about", "news", "projects", "reports", "support"];
+    const legacyRoutes = ["about", "news", "projects", "support"];
 
     // Слаги, змінені після правок транслітерації (і→ї тощо). Google досі тримає
     // старі адреси в черзі сканування, тому вони мають віддавати постійне
@@ -107,6 +107,12 @@ const nextConfig: NextConfig = {
 
     return [
       { source: "/", destination: "/uk", permanent: true },
+      // Розділ «Звітність» прибрано з сайту; старі адреси → головна (301,
+      // щоб Google швидше викинув їх з індексу без 404).
+      { source: "/reports", destination: "/uk", statusCode: 301 },
+      { source: "/reports/:path*", destination: "/uk", statusCode: 301 },
+      { source: "/:lang(uk|en)/reports", destination: "/:lang", statusCode: 301 },
+      { source: "/:lang(uk|en)/reports/:path*", destination: "/:lang", statusCode: 301 },
       // Специфічні правила для старих слагів — вище за загальні wildcard-и.
       ...legacySlugs.flatMap(({ from, to }) => [
         { source: `/:lang(uk|en)/news/${from}`, destination: `/:lang/news/${to}`, permanent: true },

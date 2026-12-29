@@ -14,7 +14,6 @@ const staticRoutes = [
   "/about",
   "/news",
   "/projects",
-  "/reports",
   "/support",
 ];
 

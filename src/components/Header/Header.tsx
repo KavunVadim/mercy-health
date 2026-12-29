@@ -48,10 +48,6 @@ export default function Header({
       href: `/${lang}/news`,
       label: dictionary.navigation.materials,
     },
-    {
-      href: `/${lang}/reports`,
-      label: dictionary.navigation.reports,
-    },
   ];
 
   return (
